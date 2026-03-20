@@ -7,7 +7,18 @@ Terminal typing speed game built with Python & Textual.
 ```bash
 git clone https://github.com/pivovaizer/keypunch.git
 cd keypunch
+```
+
+With [uv](https://docs.astral.sh/uv/):
+
+```bash
 uv sync
+```
+
+Or with pip:
+
+```bash
+pip install textual
 ```
 
 ## Run
